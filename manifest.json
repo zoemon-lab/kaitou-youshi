@@ -1,0 +1,27 @@
+{
+  "name": "カイトウヨウシ｜解答用紙の自動レイアウト",
+  "short_name": "カイトウヨウシ",
+  "description": "大問ごとに、指示文・小問の数・種類・配点を入れると、種類に合った大きさの解答欄を自動で並べます（記号・語句は1行に複数、計算・記述は余白、図・証明は大きく）。初期設定は「枠なし」：自由に書ける余白と右端の「答＿＿＿」。枠ありの表形式にも切り",
+  "id": "/kaitou-youshi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#334155",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
